@@ -68,10 +68,12 @@ Read from the Zenodo records API on 2026-12-18 (cached read: `physics-continuum/
 | file | `NRT_Standalone.docx` |
 | keywords | include `Brain-Computational-Sentience Interface` |
 
-Two other records carry `BCSI` as a keyword: DOI 10.5281/zenodo.19226422 (2026-03-25) and DOI
-10.5281/zenodo.19244010 (2026-03-26). All three are owned by the same author and all three are dated after
-the October 2023 physics deposit, which places the component name later than the framework's physics and
-earlier than any interface claim made against it.
+Three other records carry `BCSI` as a keyword: DOI 10.5281/zenodo.19226422 (2026-03-25), DOI
+10.5281/zenodo.19229417 (2026-03-25) and DOI 10.5281/zenodo.19244010 (2026-03-26). A first read of 2026-12-18
+named two of them and omitted 19229417; §7 carries the full keyword read and the command. All four records
+are owned by the same author and all four are dated after the October 2023 readiness date of the physics
+deposit, which places the component name later than the framework's physics and earlier than any interface
+claim made against it.
 
 The record names the mechanism this repository's B-2 and B-5 are written over — `F_TUNE Dynamics` and the
 `N² Biological Scaling Law` both appear in its title — so `CONDITIONS.md` cites it rather than restating it.
@@ -129,3 +131,63 @@ Recorded so a later reader does not treat an absence as a finding:
   `papers/02-prior-art.md` for that reason and must not be added until each is read from its publisher.
 - The transmission history of the four AUF notices is the owner's statement. `auf-papers/papers-2026-10-12/PAPER-MANIFEST.md:28-30` says
   so in the estate's own words and `README.md` §8 carries that line rather than replacing it.
+
+## 7. The component's date in the plan, read from the registry metadata
+
+Owner, 2026-12-18: BCSI has been part of the plan since October 2023, and the component appears in the 2026
+publication line of Quantum Mirror Theory. `README.md` §1 states that sentence. This section carries the
+registry read behind it, so a reader can check the sentence without the conversation that produced it.
+
+Read from the Zenodo records API on 2026-12-18, one call per record, the cached equivalents being
+`physics-continuum/zen-19226422.json` and `physics-continuum/zen-19228432.json` in the estate's files:
+
+| Record | publication_date | `BCSI` in keywords | Related-identifier rows naming DOI 10.5281/zenodo.18407686 | Rows read |
+|---|---|---|---|---|
+| 10.5281/zenodo.19226422, Sentience Physics | 2026-03-25 | the acronym and the expansion | `isSupplementTo`, `references` | 7 |
+| 10.5281/zenodo.19228432, Neuroresonance Theory | 2026-03-26 | the acronym and the expansion | `isSupplementTo`, `references` | 10 |
+| 10.5281/zenodo.19229417, NRT as a physical substrate for genomic foundation model emergence | 2026-03-25 | the acronym | `isSupplementTo` | 10 |
+| 10.5281/zenodo.19244010, The QMT-BLOOM AGI Architecture | 2026-03-26 | the acronym | `isSupplementTo`, `references` | 12 |
+
+The command, run as written:
+
+```
+python3 - <<'PY'
+import json, urllib.request
+for recid in ("19226422", "19228432", "19229417", "19244010", "18407686"):
+    m = json.load(urllib.request.urlopen(
+        "https://zenodo.org/api/records/%s" % recid, timeout=30))["metadata"]
+    print(recid, m.get("publication_date"), len(m.get("keywords", [])),
+          [k for k in m.get("keywords", []) if "BCSI" in k],
+          [(x["relation"], x["identifier"]) for x in m.get("related_identifiers", [])
+           if "18407686" in json.dumps(x)])
+PY
+```
+
+Three figures in that table carry the claim.
+
+Each of the four 2026 records lists DOI 10.5281/zenodo.18407686 among its related identifiers, and three of
+the four state the relation twice, once as `isSupplementTo` and once as `references`. The deposits describe
+themselves as supplements to that theory, so the 2026 component name and the 2023 theory are one line of work
+in the registry's own metadata rather than in this repository's assertion.
+
+DOI 10.5281/zenodo.18407686 was read in the same run. It returns `publication_date` 2026-01-28, an empty
+`keywords` list, one related identifier (DOI 10.5281/zenodo.18913463, Resonance Physics, `isSupplementedBy`),
+and no occurrence of the string `BCSI` in any metadata field.
+
+The October 2023 date is the readiness date of that theory as the estate's own files record it, at
+`neuronance/README.md:1088-1089` and in the theory file quoted at
+`physics-of-intelligence/delineations/04-quantum-resonance-sentience-continuum.md:65`. It is not a registry
+date, and §1 keeps the two kinds separate.
+
+What the read does not do:
+
+- It does not place the string in the 2023 work. The theory record's metadata names neither the acronym nor
+  its expansion, so the plan date is the owner's statement, recorded as a statement, and the registry
+  evidence for it is the supplement relation the 2026 records declare.
+- It does not date the condition set B-1 to B-5. Those are this repository's contribution and carry
+  2026-12-18, as `README.md` §9 and §11 record.
+
+Correction, same day. §3 first named two records besides DOI 10.5281/zenodo.19228432 as carrying the keyword.
+The table above is the second read of the same set on 2026-12-18 and it returns a third, DOI 10.5281/zenodo.19229417,
+so §3 now names three and `README.md` §1 carries the same count.
+

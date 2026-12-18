@@ -32,8 +32,20 @@ The record that carries the component names the mechanism in its title: "Neurore
 Coupling of Biological Systems to the Afolabi Field — F_TUNE Dynamics, BCSI Pathway, and the N²
 Biological Scaling Law (Wave 3.5 of the Afolabi Unified Framework)". `BCSI Pathway` is the second term in
 that title and `Brain-Computational-Sentience Interface` is the expansion on the same record's keyword
-list. Two further records carry the keyword: DOI 10.5281/zenodo.19226422 (2026-03-25) and DOI
-10.5281/zenodo.19244010 (2026-03-26).
+list. Three further records carry `BCSI` as a keyword, DOI 10.5281/zenodo.19226422 (2026-03-25), DOI
+10.5281/zenodo.19229417 (2026-03-25) and DOI 10.5281/zenodo.19244010 (2026-03-26), and 10.5281/zenodo.19226422
+is the only one of those three that also carries the expansion string. The keyword read is
+`papers/01-continuity-and-names.md` §7.
+
+The component is not a later addition to the plan. The owner's ruling of 2026-12-18 dates BCSI's place in
+the plan to October 2023, the readiness date this record carries for Quantum Mirror Theory in §6, and the
+2026 deposits state the connection themselves: DOI 10.5281/zenodo.19226422, DOI 10.5281/zenodo.19228432,
+DOI 10.5281/zenodo.19229417 and DOI 10.5281/zenodo.19244010 each list DOI 10.5281/zenodo.18407686 among
+their related identifiers, and three of those four list it as both `isSupplementTo` and `references`. The
+Quantum Mirror Theory record's own metadata carries no keyword and no occurrence of the string `BCSI`, so
+the component reads as that theory's coupling stated under its own name in 2026 rather than as a 2026 idea
+attached to a 2023 theory. The rows, the read date and the command are `papers/01-continuity-and-names.md`
+§7.
 
 Before this repository, neither term was defined in the estate's tracked prose. A whole-word read for
 `BCSI` and a whole-word read for `BBI` each return 0 lines across the 31 repository trees under this
@@ -178,7 +190,7 @@ file it was read from. The full read, with the verification log, is
 
 | Date stated | What it dates | Source |
 |---|---|---|
-| October 2023 | Quantum Mirror Theory first published, the physics the coupling is defined over | `neuronance/README.md:1088-1089`; `physics-of-intelligence/delineations/04-quantum-resonance-sentience-continuum.md:65` |
+| October 2023 | Quantum Mirror Theory first published, the physics the coupling is defined over, and the plan date the BCSI component carries (§1) | `neuronance/README.md:1088-1089`; `physics-of-intelligence/delineations/04-quantum-resonance-sentience-continuum.md:65` |
 | August 2025 | AUF priority date asserted against Meta's "Neural Computers" | `auf/NEURAL_COMPUTERS_DIVERGENCE.md:6` |
 | 2026-01-28 | DOI 10.5281/zenodo.18407686, the base-20 qudit carrier and the cascade | `qnc-native/README.md:264` |
 | 2026-01-28T22:56:42Z | `aevov/neuroresonance-theory` repository created | `qnc-native/README.md:265` |
