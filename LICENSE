@@ -1,0 +1,100 @@
+Licence terms for this repository
+
+Copyright (c) 2026 Babatope Afolabi · WPWakanda LLC d/b/a Aevov Corporation.
+ORCID 0009-0002-9146-2587. Designation 2026-12-18, version 1.0.
+
+This repository distinguishes three classes of material: the documents, the checker that grades them,
+and the mechanisms they describe. The first two carry a licence, the third does not. It then states one
+thing about the licensed class that the estate's other records have not had to state, because this
+framework's subject is a device class other people published a decade earlier: the framework is
+licensable and no interface realisation is claimed by it. Read each section before reusing anything.
+
+1. DOCUMENTS — CC BY 4.0
+
+The prose and tables in README.md, CONDITIONS.md, STATUS.md, papers/01-continuity-and-names.md,
+papers/02-prior-art.md and CITATION.bib are licensed under the Creative Commons Attribution 4.0
+International licence. The canonical text is at
+https://creativecommons.org/licenses/by/4.0/legalcode and the human-readable summary at
+https://creativecommons.org/licenses/by/4.0/deed.en
+
+You may copy, redistribute, adapt and build commercially on these documents on one condition:
+attribution. Credit as
+
+    Babatope Afolabi, "Brain-to-Brain Interface: the framework, its coupling component BCSI, and the
+    conditions a realisation has to satisfy", Aevov / WPWakanda LLC, 2026.
+    ORCID 0009-0002-9146-2587.
+
+and link to this repository. Where a term, result or record quoted here belongs to a third party,
+including the Kuramoto oscillator model, the transcranial and EEG interface results of O'Doherty,
+Pais-Vieira, Yoo, Rao, Jiang and colleagues named in papers/02-prior-art.md, the lattice and packing
+results the substrate argument depends on, and the Zenodo deposits cited, that party's own terms continue
+to apply to it.
+
+2. CHECKER — CC BY 4.0
+
+check_bbi.py is this record's verification path: it grades the file inventory, the condition rows, the
+status labels, the anchor lines the documents cite, the privacy boundary, the derived counts and the
+date form. It carries the same licence as the documents, so a reader can rerun it against a clone and
+compare output. It is published to make the citations checkable, not as reference code for a citation
+tool.
+
+3. MECHANISMS — NOT LICENSED BY THIS REPOSITORY, AND THE FRAMEWORK LICENSED SEPARATELY
+
+Nothing here grants any right to the executable material the documents describe. That includes the
+substrate layout and its step function, the phase register and its advance rule, the frequency-tuning
+lane and its measurement path, the coupling-channel implementation, and every implementation detail of a
+running system in the Aevov estate. Those are trade secrets of WPWakanda LLC d/b/a Aevov Corporation.
+They are not published here or elsewhere in this account, and are available only under a written
+agreement. The estate's published position on this is stated in aevov/thermics README.md §6 and
+aevov/universal-brain-model paper 04 §8 as: concept and priority public, mechanism licensed.
+
+Within that split, the licensed subject of this lane is the framework: the condition set B-1 to B-5,
+their derivations, their thresholds, and the measurement that falsifies each. That is what a licence under
+this section would grant terms over.
+
+One sentence bounds it, and it is the reason this lane can be licensed at all. The framework is
+licensable; no interface realisation is claimed by it. The conditions are stated so that a system either
+satisfies them or does not, whatever it is called and whatever it presents as at its boundary; nothing
+here asserts a right over brain-to-brain interfacing, over any decoding method, or over any device that
+couples nervous systems.
+A realisation of an interface is a separate matter from a licence over these conditions, and this
+repository does not conflate them.
+
+4. PRIOR ART
+
+The framework name BBI as used here, the component name BCSI and its expansion
+Brain-Computational-Sentience Interface, the condition numbering B-1 to B-5, the preconditions as distinct
+from the conditions, the separating tests and falsifiers in
+CONDITIONS.md, the dated chain in papers/01-continuity-and-names.md, and the bounding sentences in
+papers/02-prior-art.md are published here as prior art. Publication is not a grant of licence and not a
+waiver of any claim.
+
+The prior art this record stands against is named rather than summarised away. The phrase
+"brain-to-brain interface" and the acronym BBI belong to the published device literature, from Yoo et al.
+3 April 2013 (DOI 10.1371/journal.pone.0060410) and before it; brain-to-brain as a research term is in the
+literature from 2012; device-mediated links between two nervous systems are published from 2011. Those
+dates are why the claim in this repository is over a condition set and a dated derivation rather than over
+the class. The earlier public statements of this author's own subject are the Zenodo deposits named in
+README.md §6 and the papers in aevov/auf-papers under papers-2026-10-12/.
+
+5. MATERIAL ABOUT TRADITIONS
+
+The framework this lane belongs to draws on a cosmological root that is not this author's invention, and
+no claim is made to own it. This repository's own terms are physical and interface terms; where a term
+carries a normative concept from a tradition, the term is the author's formalisation and the concept
+belongs to the tradition, which is named as such. Nothing in the conditions of CONDITIONS.md is stated as
+a claim about a tradition or a people.
+
+6. NO WARRANTY
+
+The documents are provided as they are, without warranty of any kind, express or implied, to the extent
+permitted by applicable law. The statements about this estate's implementation depth are readings taken on
+2026-12-18 against surfaces that were open to the reader, and a surface that moves may move a verdict;
+STATUS.md names the date and the anchor of each read. The statements about third parties' systems describe
+their published material and are not claims about undisclosed internals: no row in papers/02-prior-art.md
+alleges access, copying or knowledge on anybody's part, and README.md §8 reproduces the estate's own
+sentence refusing that class of claim. Four defects in the estate's published records are named in
+STATUS.md §4 rather than corrected here, because a record commit re-pins the downstream lanes that cite
+them.
+
+Contact: https://github.com/aevov
